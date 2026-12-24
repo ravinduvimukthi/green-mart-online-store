@@ -1,0 +1,6 @@
+{
+  "name": "Green Mart",
+  "description": "Freshness at Your Doorstep — Complete online grocery shopping platform for Sri Lanka with storefront, cart, checkout, order tracking, and admin analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
